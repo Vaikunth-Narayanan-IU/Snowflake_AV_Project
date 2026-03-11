@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: snowflake-av-ops-incident-assistant
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash start.sh
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9

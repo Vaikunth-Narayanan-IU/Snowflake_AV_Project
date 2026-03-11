@@ -1,0 +1,2288 @@
+[
+  {
+    "room_id": "RM-0001",
+    "room_name": "SF-Conference-01",
+    "office_location": "San Francisco, CA",
+    "room_type": "Conference Room",
+    "capacity": 13,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-30",
+    "last_health_check": "2026-03-10T03:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 78,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0002",
+    "room_name": "SF-Conference-02",
+    "office_location": "San Francisco, CA",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-01-14",
+    "last_health_check": "2026-03-10T01:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 71,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0003",
+    "room_name": "SF-Conference-03",
+    "office_location": "San Francisco, CA",
+    "room_type": "Conference Room",
+    "capacity": 12,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-11",
+    "last_health_check": "2026-03-10T12:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0004",
+    "room_name": "SW-Conference-01",
+    "office_location": "Seattle, WA",
+    "room_type": "Conference Room",
+    "capacity": 20,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-02-21",
+    "last_health_check": "2026-03-11T02:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0005",
+    "room_name": "SW-Conference-02",
+    "office_location": "Seattle, WA",
+    "room_type": "Conference Room",
+    "capacity": 15,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-17",
+    "last_health_check": "2026-03-11T08:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 90,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0006",
+    "room_name": "SW-Conference-03",
+    "office_location": "Seattle, WA",
+    "room_type": "Conference Room",
+    "capacity": 16,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-06",
+    "last_health_check": "2026-03-11T11:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 79,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0007",
+    "room_name": "NY-Conference-01",
+    "office_location": "New York, NY",
+    "room_type": "Conference Room",
+    "capacity": 11,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-11",
+    "last_health_check": "2026-03-11T01:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 75,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0008",
+    "room_name": "NY-Boardroom-02",
+    "office_location": "New York, NY",
+    "room_type": "Boardroom",
+    "capacity": 21,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-22",
+    "last_health_check": "2026-03-10T07:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 71,
+    "devices_installed": 7
+  },
+  {
+    "room_id": "RM-0009",
+    "room_name": "NY-Conference-03",
+    "office_location": "New York, NY",
+    "room_type": "Conference Room",
+    "capacity": 9,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-10-26",
+    "last_health_check": "2026-03-10T05:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 72,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0010",
+    "room_name": "NY-Conference-04",
+    "office_location": "New York, NY",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-05",
+    "last_health_check": "2026-03-10T03:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 88,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0011",
+    "room_name": "NY-Conference-05",
+    "office_location": "New York, NY",
+    "room_type": "Conference Room",
+    "capacity": 17,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-13",
+    "last_health_check": "2026-03-11T09:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 88,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0012",
+    "room_name": "CI-Huddle-01",
+    "office_location": "Chicago, IL",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-20",
+    "last_health_check": "2026-03-10T17:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0013",
+    "room_name": "CI-Boardroom-02",
+    "office_location": "Chicago, IL",
+    "room_type": "Boardroom",
+    "capacity": 23,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-18",
+    "last_health_check": "2026-03-10T02:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0014",
+    "room_name": "CI-Conference-03",
+    "office_location": "Chicago, IL",
+    "room_type": "Conference Room",
+    "capacity": 9,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-31",
+    "last_health_check": "2026-03-10T22:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 84,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0015",
+    "room_name": "CI-Conference-04",
+    "office_location": "Chicago, IL",
+    "room_type": "Conference Room",
+    "capacity": 20,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-13",
+    "last_health_check": "2026-03-10T22:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 85,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0016",
+    "room_name": "AT-Conference-01",
+    "office_location": "Austin, TX",
+    "room_type": "Conference Room",
+    "capacity": 15,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-19",
+    "last_health_check": "2026-03-10T16:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 85,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0017",
+    "room_name": "AT-Boardroom-02",
+    "office_location": "Austin, TX",
+    "room_type": "Boardroom",
+    "capacity": 16,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-09",
+    "last_health_check": "2026-03-10T19:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 96,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0018",
+    "room_name": "AT-Conference-03",
+    "office_location": "Austin, TX",
+    "room_type": "Conference Room",
+    "capacity": 11,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-22",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 65,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0019",
+    "room_name": "AT-Boardroom-04",
+    "office_location": "Austin, TX",
+    "room_type": "Boardroom",
+    "capacity": 20,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-19",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 94,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0020",
+    "room_name": "DC-Conference-01",
+    "office_location": "Denver, CO",
+    "room_type": "Conference Room",
+    "capacity": 18,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-26",
+    "last_health_check": "2026-03-11T06:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 91,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0021",
+    "room_name": "DC-Event-02",
+    "office_location": "Denver, CO",
+    "room_type": "Event Space",
+    "capacity": 36,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-01",
+    "last_health_check": "2026-03-11T00:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 69,
+    "devices_installed": 10
+  },
+  {
+    "room_id": "RM-0022",
+    "room_name": "DC-Huddle-03",
+    "office_location": "Denver, CO",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Offline",
+    "last_maintenance_date": "2025-12-26",
+    "last_health_check": "2026-03-10T17:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0023",
+    "room_name": "DC-Boardroom-04",
+    "office_location": "Denver, CO",
+    "room_type": "Boardroom",
+    "capacity": 21,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-25",
+    "last_health_check": "2026-03-11T05:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 87,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0024",
+    "room_name": "DC-Conference-05",
+    "office_location": "Denver, CO",
+    "room_type": "Conference Room",
+    "capacity": 18,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-05",
+    "last_health_check": "2026-03-11T11:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 94,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0025",
+    "room_name": "BM-Conference-01",
+    "office_location": "Boston, MA",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-23",
+    "last_health_check": "2026-03-10T12:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 80,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0026",
+    "room_name": "BM-Huddle-02",
+    "office_location": "Boston, MA",
+    "room_type": "Huddle Room",
+    "capacity": 3,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-22",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 77,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0027",
+    "room_name": "BM-Conference-03",
+    "office_location": "Boston, MA",
+    "room_type": "Conference Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-21",
+    "last_health_check": "2026-03-10T23:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 85,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0028",
+    "room_name": "AG-Huddle-01",
+    "office_location": "Atlanta, GA",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-21",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 77,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0029",
+    "room_name": "AG-Conference-02",
+    "office_location": "Atlanta, GA",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-01",
+    "last_health_check": "2026-03-10T01:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 95,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0030",
+    "room_name": "AG-Conference-03",
+    "office_location": "Atlanta, GA",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-11",
+    "last_health_check": "2026-03-10T22:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0031",
+    "room_name": "WD-Conference-01",
+    "office_location": "Washington, DC",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-04",
+    "last_health_check": "2026-03-10T14:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 87,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0032",
+    "room_name": "WD-Conference-02",
+    "office_location": "Washington, DC",
+    "room_type": "Conference Room",
+    "capacity": 17,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2025-12-09",
+    "last_health_check": "2026-03-10T16:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0033",
+    "room_name": "WD-Conference-03",
+    "office_location": "Washington, DC",
+    "room_type": "Conference Room",
+    "capacity": 9,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-25",
+    "last_health_check": "2026-03-10T19:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0034",
+    "room_name": "WD-Conference-04",
+    "office_location": "Washington, DC",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-15",
+    "last_health_check": "2026-03-11T06:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 75,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0035",
+    "room_name": "SJ-Huddle-01",
+    "office_location": "San Jose, CA",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-06",
+    "last_health_check": "2026-03-10T11:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 69,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0036",
+    "room_name": "SJ-Boardroom-02",
+    "office_location": "San Jose, CA",
+    "room_type": "Boardroom",
+    "capacity": 21,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-12",
+    "last_health_check": "2026-03-11T02:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0037",
+    "room_name": "SJ-Boardroom-03",
+    "office_location": "San Jose, CA",
+    "room_type": "Boardroom",
+    "capacity": 16,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-03",
+    "last_health_check": "2026-03-10T10:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 84,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0038",
+    "room_name": "SJ-Boardroom-04",
+    "office_location": "San Jose, CA",
+    "room_type": "Boardroom",
+    "capacity": 27,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-02-05",
+    "last_health_check": "2026-03-10T00:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 67,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0039",
+    "room_name": "LA-Huddle-01",
+    "office_location": "Los Angeles, CA",
+    "room_type": "Huddle Room",
+    "capacity": 7,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-10",
+    "last_health_check": "2026-03-10T06:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 91,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0040",
+    "room_name": "LA-Huddle-02",
+    "office_location": "Los Angeles, CA",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Attention",
+    "network_status": "Offline",
+    "last_maintenance_date": "2025-11-16",
+    "last_health_check": "2026-03-10T10:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 76,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0041",
+    "room_name": "LA-Conference-03",
+    "office_location": "Los Angeles, CA",
+    "room_type": "Conference Room",
+    "capacity": 16,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-18",
+    "last_health_check": "2026-03-11T08:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 97,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0042",
+    "room_name": "LA-Boardroom-04",
+    "office_location": "Los Angeles, CA",
+    "room_type": "Boardroom",
+    "capacity": 25,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-13",
+    "last_health_check": "2026-03-10T09:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 78,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0043",
+    "room_name": "PA-Huddle-01",
+    "office_location": "Phoenix, AZ",
+    "room_type": "Huddle Room",
+    "capacity": 3,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-20",
+    "last_health_check": "2026-03-10T14:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 76,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0044",
+    "room_name": "PA-Conference-02",
+    "office_location": "Phoenix, AZ",
+    "room_type": "Conference Room",
+    "capacity": 18,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-17",
+    "last_health_check": "2026-03-11T10:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0045",
+    "room_name": "PA-Huddle-03",
+    "office_location": "Phoenix, AZ",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-07",
+    "last_health_check": "2026-03-10T02:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 82,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0046",
+    "room_name": "DT-Conference-01",
+    "office_location": "Dallas, TX",
+    "room_type": "Conference Room",
+    "capacity": 13,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-22",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 73,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0047",
+    "room_name": "DT-Huddle-02",
+    "office_location": "Dallas, TX",
+    "room_type": "Huddle Room",
+    "capacity": 5,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-21",
+    "last_health_check": "2026-03-11T11:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 78,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0048",
+    "room_name": "DT-Conference-03",
+    "office_location": "Dallas, TX",
+    "room_type": "Conference Room",
+    "capacity": 9,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-10-31",
+    "last_health_check": "2026-03-10T07:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 98,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0049",
+    "room_name": "DT-Event-04",
+    "office_location": "Dallas, TX",
+    "room_type": "Event Space",
+    "capacity": 66,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-24",
+    "last_health_check": "2026-03-10T02:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 70,
+    "devices_installed": 10
+  },
+  {
+    "room_id": "RM-0050",
+    "room_name": "DT-Boardroom-05",
+    "office_location": "Dallas, TX",
+    "room_type": "Boardroom",
+    "capacity": 22,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-03-02",
+    "last_health_check": "2026-03-10T22:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 94,
+    "devices_installed": 7
+  },
+  {
+    "room_id": "RM-0051",
+    "room_name": "MF-Conference-01",
+    "office_location": "Miami, FL",
+    "room_type": "Conference Room",
+    "capacity": 10,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-11",
+    "last_health_check": "2026-03-10T12:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 67,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0052",
+    "room_name": "MF-Huddle-02",
+    "office_location": "Miami, FL",
+    "room_type": "Huddle Room",
+    "capacity": 5,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-10-31",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 84,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0053",
+    "room_name": "MF-Huddle-03",
+    "office_location": "Miami, FL",
+    "room_type": "Huddle Room",
+    "capacity": 6,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-29",
+    "last_health_check": "2026-03-10T04:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 90,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0054",
+    "room_name": "RN-Conference-01",
+    "office_location": "Raleigh, NC",
+    "room_type": "Conference Room",
+    "capacity": 20,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-05",
+    "last_health_check": "2026-03-10T02:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0055",
+    "room_name": "RN-Boardroom-02",
+    "office_location": "Raleigh, NC",
+    "room_type": "Boardroom",
+    "capacity": 27,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-23",
+    "last_health_check": "2026-03-10T19:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 80,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0056",
+    "room_name": "RN-Huddle-03",
+    "office_location": "Raleigh, NC",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-26",
+    "last_health_check": "2026-03-11T02:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 77,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0057",
+    "room_name": "RN-Event-04",
+    "office_location": "Raleigh, NC",
+    "room_type": "Event Space",
+    "capacity": 33,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-04",
+    "last_health_check": "2026-03-10T00:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 9
+  },
+  {
+    "room_id": "RM-0058",
+    "room_name": "RN-Conference-05",
+    "office_location": "Raleigh, NC",
+    "room_type": "Conference Room",
+    "capacity": 10,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Attention",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-01-03",
+    "last_health_check": "2026-03-11T05:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 79,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0059",
+    "room_name": "PO-Boardroom-01",
+    "office_location": "Portland, OR",
+    "room_type": "Boardroom",
+    "capacity": 16,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-15",
+    "last_health_check": "2026-03-11T09:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0060",
+    "room_name": "PO-Conference-02",
+    "office_location": "Portland, OR",
+    "room_type": "Conference Room",
+    "capacity": 11,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-05",
+    "last_health_check": "2026-03-11T11:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0061",
+    "room_name": "PO-Conference-03",
+    "office_location": "Portland, OR",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-03-01",
+    "last_health_check": "2026-03-10T06:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0062",
+    "room_name": "PO-Conference-04",
+    "office_location": "Portland, OR",
+    "room_type": "Conference Room",
+    "capacity": 16,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-11",
+    "last_health_check": "2026-03-10T16:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 93,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0063",
+    "room_name": "PO-Conference-05",
+    "office_location": "Portland, OR",
+    "room_type": "Conference Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Outdated",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2025-12-27",
+    "last_health_check": "2026-03-10T22:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 66,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0064",
+    "room_name": "SL-Conference-01",
+    "office_location": "Salt Lake City, UT",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-14",
+    "last_health_check": "2026-03-10T04:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0065",
+    "room_name": "SL-Huddle-02",
+    "office_location": "Salt Lake City, UT",
+    "room_type": "Huddle Room",
+    "capacity": 5,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-19",
+    "last_health_check": "2026-03-10T03:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0066",
+    "room_name": "SL-Conference-03",
+    "office_location": "Salt Lake City, UT",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-13",
+    "last_health_check": "2026-03-10T11:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 77,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0067",
+    "room_name": "SL-Conference-04",
+    "office_location": "Salt Lake City, UT",
+    "room_type": "Conference Room",
+    "capacity": 20,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-19",
+    "last_health_check": "2026-03-10T05:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 96,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0068",
+    "room_name": "SL-Conference-05",
+    "office_location": "Salt Lake City, UT",
+    "room_type": "Conference Room",
+    "capacity": 11,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-31",
+    "last_health_check": "2026-03-11T06:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 67,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0069",
+    "room_name": "NT-Huddle-01",
+    "office_location": "Nashville, TN",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-18",
+    "last_health_check": "2026-03-10T03:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0070",
+    "room_name": "NT-Huddle-02",
+    "office_location": "Nashville, TN",
+    "room_type": "Huddle Room",
+    "capacity": 5,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-19",
+    "last_health_check": "2026-03-10T05:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 82,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0071",
+    "room_name": "NT-Boardroom-03",
+    "office_location": "Nashville, TN",
+    "room_type": "Boardroom",
+    "capacity": 25,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-01-04",
+    "last_health_check": "2026-03-10T08:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0072",
+    "room_name": "NT-Conference-04",
+    "office_location": "Nashville, TN",
+    "room_type": "Conference Room",
+    "capacity": 20,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-28",
+    "last_health_check": "2026-03-11T05:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 94,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0073",
+    "room_name": "NT-Huddle-05",
+    "office_location": "Nashville, TN",
+    "room_type": "Huddle Room",
+    "capacity": 6,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Offline",
+    "last_maintenance_date": "2025-12-25",
+    "last_health_check": "2026-03-11T10:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 66,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0074",
+    "room_name": "MM-Huddle-01",
+    "office_location": "Minneapolis, MN",
+    "room_type": "Huddle Room",
+    "capacity": 6,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Attention",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-02-07",
+    "last_health_check": "2026-03-10T23:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 84,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0075",
+    "room_name": "MM-Boardroom-02",
+    "office_location": "Minneapolis, MN",
+    "room_type": "Boardroom",
+    "capacity": 24,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-22",
+    "last_health_check": "2026-03-11T03:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 88,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0076",
+    "room_name": "MM-Conference-03",
+    "office_location": "Minneapolis, MN",
+    "room_type": "Conference Room",
+    "capacity": 17,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-21",
+    "last_health_check": "2026-03-10T01:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 89,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0077",
+    "room_name": "MM-Conference-04",
+    "office_location": "Minneapolis, MN",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-05",
+    "last_health_check": "2026-03-10T09:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 96,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0078",
+    "room_name": "PP-Conference-01",
+    "office_location": "Philadelphia, PA",
+    "room_type": "Conference Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-17",
+    "last_health_check": "2026-03-11T08:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 71,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0079",
+    "room_name": "PP-Huddle-02",
+    "office_location": "Philadelphia, PA",
+    "room_type": "Huddle Room",
+    "capacity": 3,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-12",
+    "last_health_check": "2026-03-10T14:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 70,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0080",
+    "room_name": "PP-Huddle-03",
+    "office_location": "Philadelphia, PA",
+    "room_type": "Huddle Room",
+    "capacity": 7,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-13",
+    "last_health_check": "2026-03-10T04:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 78,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0081",
+    "room_name": "PP-Conference-04",
+    "office_location": "Philadelphia, PA",
+    "room_type": "Conference Room",
+    "capacity": 20,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Outdated",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-01-11",
+    "last_health_check": "2026-03-11T06:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 68,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0082",
+    "room_name": "PP-Conference-05",
+    "office_location": "Philadelphia, PA",
+    "room_type": "Conference Room",
+    "capacity": 19,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-02",
+    "last_health_check": "2026-03-11T10:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 94,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0083",
+    "room_name": "TO-Event-01",
+    "office_location": "Toronto, ON",
+    "room_type": "Event Space",
+    "capacity": 68,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2025-11-04",
+    "last_health_check": "2026-03-10T05:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 68,
+    "devices_installed": 9
+  },
+  {
+    "room_id": "RM-0084",
+    "room_name": "TO-Boardroom-02",
+    "office_location": "Toronto, ON",
+    "room_type": "Boardroom",
+    "capacity": 17,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-28",
+    "last_health_check": "2026-03-10T12:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0085",
+    "room_name": "TO-Conference-03",
+    "office_location": "Toronto, ON",
+    "room_type": "Conference Room",
+    "capacity": 18,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-20",
+    "last_health_check": "2026-03-10T05:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 76,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0086",
+    "room_name": "VB-Conference-01",
+    "office_location": "Vancouver, BC",
+    "room_type": "Conference Room",
+    "capacity": 15,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-16",
+    "last_health_check": "2026-03-10T06:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0087",
+    "room_name": "VB-Huddle-02",
+    "office_location": "Vancouver, BC",
+    "room_type": "Huddle Room",
+    "capacity": 5,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-03-03",
+    "last_health_check": "2026-03-10T20:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0088",
+    "room_name": "VB-Huddle-03",
+    "office_location": "Vancouver, BC",
+    "room_type": "Huddle Room",
+    "capacity": 3,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-12",
+    "last_health_check": "2026-03-10T18:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 69,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0089",
+    "room_name": "VB-Huddle-04",
+    "office_location": "Vancouver, BC",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-11",
+    "last_health_check": "2026-03-11T11:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0090",
+    "room_name": "LU-Huddle-01",
+    "office_location": "London, UK",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2025-12-14",
+    "last_health_check": "2026-03-11T09:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 91,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0091",
+    "room_name": "LU-Huddle-02",
+    "office_location": "London, UK",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-16",
+    "last_health_check": "2026-03-10T23:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0092",
+    "room_name": "LU-Boardroom-03",
+    "office_location": "London, UK",
+    "room_type": "Boardroom",
+    "capacity": 21,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-25",
+    "last_health_check": "2026-03-11T03:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 85,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0093",
+    "room_name": "DI-Event-01",
+    "office_location": "Dublin, IE",
+    "room_type": "Event Space",
+    "capacity": 50,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-31",
+    "last_health_check": "2026-03-10T06:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 7
+  },
+  {
+    "room_id": "RM-0094",
+    "room_name": "DI-Conference-02",
+    "office_location": "Dublin, IE",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-11",
+    "last_health_check": "2026-03-10T10:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 91,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0095",
+    "room_name": "DI-Conference-03",
+    "office_location": "Dublin, IE",
+    "room_type": "Conference Room",
+    "capacity": 12,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-03-01",
+    "last_health_check": "2026-03-10T04:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0096",
+    "room_name": "BI-Huddle-01",
+    "office_location": "Bangalore, IN",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Google Meet",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Outdated",
+    "network_status": "Offline",
+    "last_maintenance_date": "2025-12-30",
+    "last_health_check": "2026-03-10T08:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 86,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0097",
+    "room_name": "BI-Conference-02",
+    "office_location": "Bangalore, IN",
+    "room_type": "Conference Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-05",
+    "last_health_check": "2026-03-10T18:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 98,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0098",
+    "room_name": "BI-Huddle-03",
+    "office_location": "Bangalore, IN",
+    "room_type": "Huddle Room",
+    "capacity": 3,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-11",
+    "last_health_check": "2026-03-10T16:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 81,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0099",
+    "room_name": "BI-Conference-04",
+    "office_location": "Bangalore, IN",
+    "room_type": "Conference Room",
+    "capacity": 11,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-03-01",
+    "last_health_check": "2026-03-10T13:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 75,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0100",
+    "room_name": "HI-Huddle-01",
+    "office_location": "Hyderabad, IN",
+    "room_type": "Huddle Room",
+    "capacity": 8,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-19",
+    "last_health_check": "2026-03-11T01:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 69,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0101",
+    "room_name": "HI-Conference-02",
+    "office_location": "Hyderabad, IN",
+    "room_type": "Conference Room",
+    "capacity": 15,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Offline",
+    "last_maintenance_date": "2026-01-11",
+    "last_health_check": "2026-03-10T16:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 69,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0102",
+    "room_name": "HI-Event-03",
+    "office_location": "Hyderabad, IN",
+    "room_type": "Event Space",
+    "capacity": 77,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Neat",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-21",
+    "last_health_check": "2026-03-10T04:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 71,
+    "devices_installed": 7
+  },
+  {
+    "room_id": "RM-0103",
+    "room_name": "HI-Conference-04",
+    "office_location": "Hyderabad, IN",
+    "room_type": "Conference Room",
+    "capacity": 17,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-10",
+    "last_health_check": "2026-03-10T23:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 65,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0104",
+    "room_name": "HI-Huddle-05",
+    "office_location": "Hyderabad, IN",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-11",
+    "last_health_check": "2026-03-10T18:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 92,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0105",
+    "room_name": "SS-Conference-01",
+    "office_location": "Singapore, SG",
+    "room_type": "Conference Room",
+    "capacity": 10,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Outdated",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-30",
+    "last_health_check": "2026-03-11T02:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 77,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0106",
+    "room_name": "SS-Huddle-02",
+    "office_location": "Singapore, SG",
+    "room_type": "Huddle Room",
+    "capacity": 3,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Biamp",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-10",
+    "last_health_check": "2026-03-10T11:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 74,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0107",
+    "room_name": "SS-Conference-03",
+    "office_location": "Singapore, SG",
+    "room_type": "Conference Room",
+    "capacity": 14,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Crestron",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2025-12-06",
+    "last_health_check": "2026-03-10T05:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 98,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0108",
+    "room_name": "SS-Conference-04",
+    "office_location": "Singapore, SG",
+    "room_type": "Conference Room",
+    "capacity": 16,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-07",
+    "last_health_check": "2026-03-10T16:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 65,
+    "devices_installed": 6
+  },
+  {
+    "room_id": "RM-0109",
+    "room_name": "SA-Conference-01",
+    "office_location": "Sydney, AU",
+    "room_type": "Conference Room",
+    "capacity": 13,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Attention",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-25",
+    "last_health_check": "2026-03-10T10:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 64,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0110",
+    "room_name": "SA-Conference-02",
+    "office_location": "Sydney, AU",
+    "room_type": "Conference Room",
+    "capacity": 9,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Shure",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-04",
+    "last_health_check": "2026-03-11T10:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 85,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0111",
+    "room_name": "SA-Conference-03",
+    "office_location": "Sydney, AU",
+    "room_type": "Conference Room",
+    "capacity": 9,
+    "installed_platforms": [
+      "Google Meet",
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-11-24",
+    "last_health_check": "2026-03-11T11:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 65,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0112",
+    "room_name": "SA-Conference-04",
+    "office_location": "Sydney, AU",
+    "room_type": "Conference Room",
+    "capacity": 18,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-02",
+    "last_health_check": "2026-03-10T17:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 98,
+    "devices_installed": 4
+  },
+  {
+    "room_id": "RM-0113",
+    "room_name": "TJ-Huddle-01",
+    "office_location": "Tokyo, JP",
+    "room_type": "Huddle Room",
+    "capacity": 4,
+    "installed_platforms": [
+      "Other",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2025-12-09",
+    "last_health_check": "2026-03-10T06:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 67,
+    "devices_installed": 3
+  },
+  {
+    "room_id": "RM-0114",
+    "room_name": "TJ-Boardroom-02",
+    "office_location": "Tokyo, JP",
+    "room_type": "Boardroom",
+    "capacity": 26,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Cisco",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-22",
+    "last_health_check": "2026-03-11T07:33",
+    "room_status": "Critical",
+    "meeting_readiness_score": 67,
+    "devices_installed": 7
+  },
+  {
+    "room_id": "RM-0115",
+    "room_name": "TJ-Event-03",
+    "office_location": "Tokyo, JP",
+    "room_type": "Event Space",
+    "capacity": 58,
+    "installed_platforms": [
+      "Google Meet",
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Lenovo",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-01-22",
+    "last_health_check": "2026-03-10T10:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 70,
+    "devices_installed": 8
+  },
+  {
+    "room_id": "RM-0116",
+    "room_name": "TJ-Conference-04",
+    "office_location": "Tokyo, JP",
+    "room_type": "Conference Room",
+    "capacity": 10,
+    "installed_platforms": [
+      "Teams",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Logitech",
+    "firmware_status": "Current",
+    "network_status": "Degraded",
+    "last_maintenance_date": "2026-01-14",
+    "last_health_check": "2026-03-10T14:33",
+    "room_status": "Healthy",
+    "meeting_readiness_score": 88,
+    "devices_installed": 5
+  },
+  {
+    "room_id": "RM-0117",
+    "room_name": "TJ-Conference-05",
+    "office_location": "Tokyo, JP",
+    "room_type": "Conference Room",
+    "capacity": 18,
+    "installed_platforms": [
+      "Other",
+      "Zoom"
+    ],
+    "primary_device_vendor": "Poly",
+    "firmware_status": "Current",
+    "network_status": "Healthy",
+    "last_maintenance_date": "2026-02-01",
+    "last_health_check": "2026-03-10T11:33",
+    "room_status": "Warning",
+    "meeting_readiness_score": 72,
+    "devices_installed": 5
+  }
+]
